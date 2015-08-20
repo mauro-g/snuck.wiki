@@ -25,7 +25,7 @@ ant jar
 
 This will generate an executable jar file that is ready to run!
 
-You can also directly download a ready-to-run executable jar from [here](http://code.google.com/p/snuck/downloads/detail?name=snuck-0.1.zip) (released on October 2012, thus it may not work with recent browsers; this applies also in case of manual source code building, since the project is no longer under active development).
+You can also directly download a ready-to-run executable jar from [here](https://drive.google.com/file/d/0B8lxveQ7z4kYeUgyTVI1YlVoQzQ/view?usp=sharing) (released on October 2012, thus it may not work with recent browsers; this applies also in case of manual source code building, since the project is no longer under active development).
 
 Note: No particular prerequisites are required, in particular you just need a working JVM and Firefox installed. Furthermore, if you want to run a test with Google Chrome/Chromium, you should download the appropriate server, which is a bridge between the web browser and the driver - refer to http://code.google.com/p/chromedriver/downloads/list. A similar procedure is required for Internet Explorer too, refer to http://code.google.com/p/selenium/downloads/list. The tool has been tested with IE9 and has proven to work successfully; some issues could possibly appear with older versions of IE, but we are working to make snuck compatible with these too.
 Obviously since the tool is written in Java, you can run it in any platform.
